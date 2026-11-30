@@ -86,9 +86,14 @@ export default function SaudiArabiaPdfs() {
             <h1>Saudi Arabia Budget Dashboard</h1>
             <p>Explore public finances from the 2024 actuals through the 2027 budget.</p>
           </div>
-          <a className="budget-download" href="/pdfs/bnc-budget-publication-2027.pdf" download="BNC Budget Publication 2027.pdf">
-            <Download size={20} aria-hidden="true" /> Download Complete Brief
-          </a>
+          <div className="budget-actions">
+            <a className="budget-download" href="/pdfs/bnc-budget-publication-2027.pdf" download="BNC Budget Publication 2027.pdf">
+              <Download size={20} aria-hidden="true" /> Download Complete Brief
+            </a>
+            <a className="budget-download budget-download-secondary" href="/pdfs/bnc-budget-publication-2027-summary.pdf" download="BNC Budget Publication 2027 Summary.pdf">
+              <Download size={20} aria-hidden="true" /> Download Summary
+            </a>
+          </div>
         </header>
 
         <fieldset className="budget-years">

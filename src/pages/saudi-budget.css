@@ -31,6 +31,7 @@
 .budget-back:hover { text-decoration: underline; }
 .budget-hero h1 { font-size: clamp(2rem, 4.5vw, 3.65rem); line-height: 1.08; max-width: 16ch; margin-top: .65rem; }
 .budget-hero p { margin-top: .85rem; color: #dcecff; }
+.budget-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 .budget-download {
   display: inline-flex;
   align-items: center;
@@ -44,6 +45,8 @@
   font-weight: 750;
 }
 .budget-download:hover { background: #fff; }
+.budget-download-secondary { border: 1px solid #d8f4ed; background: transparent; color: #fff; }
+.budget-download-secondary:hover { color: var(--budget-ink); }
 .budget-hero a:focus-visible { outline-color: #fff; }
 
 .budget-years { min-width: 0; margin-top: 1.5rem; }
@@ -142,7 +145,7 @@
 }
 
 @media (max-width: 420px) {
-  .budget-download { width: 100%; }
+  .budget-actions, .budget-download { width: 100%; }
   .budget-years label { margin-inline-end: .25rem; }
   .budget-years label span { padding-inline: .6rem; }
 }
